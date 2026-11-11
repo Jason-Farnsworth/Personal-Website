@@ -2,6 +2,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     initializeEmailPopup();
     initializeBlogSearch();
+    clearButton();
     initializeTagSearch();
 
 });
@@ -56,6 +57,7 @@ function initializeBlogSearch(){
             else{
                 post.style.display = "none";
             }*/
+           console.log(searchText)
             if (text.includes(searchText)) {
 
                 // Show the post
@@ -82,6 +84,39 @@ function initializeBlogSearch(){
             });
     });
 }};
+
+function clearButton(){
+    let inputField = document.getElementById("searchBar");
+    let ClearBtn = document.getElementById("clear-btn");
+    const posts = document.querySelectorAll(".blog-post");
+
+
+    ClearBtn.addEventListener("click", function () {
+        inputField.value = "";
+        console.log(inputField.value)
+        posts.forEach(post => {
+
+            const text = post.textContent.toLowerCase();
+
+            /*if(text.includes(searchText)){
+                post.style.display = "";
+            }
+            else{
+                post.style.display = "none";
+            }*/
+            if (text.includes(inputField.value)) {
+
+                // Show the post
+                post.style.display = "";
+
+                // Wait one frame so the browser registers the display change
+                requestAnimationFrame(() => {
+                    post.classList.remove("hidden");
+                });
+            }
+            });
+    });
+}
 
 function initializeTagSearch(){
     const tagButtons = document.querySelectorAll(".tag");
