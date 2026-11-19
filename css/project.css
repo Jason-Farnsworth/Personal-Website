@@ -218,6 +218,15 @@ summary{
     height: auto;
     display: block;
 }
+.island-postcard{
+    width: 750px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    padding-top: 20px;
+    padding-left: 15px;
+    transform: rotate(357deg);
+}
 
 .octopath-image {
     width: 400px;
@@ -405,6 +414,14 @@ figure{
         margin: 0;
         /*width: 100%;*/
     }
+    .island-postcard{
+        width: 750px;
+        max-width: 100%;
+        height: auto;
+        display: block;
+        padding: 0;
+        transform: rotate(357deg);
+    }
     .left-image, video{
         width: 100%;
         height: auto;
@@ -487,4 +504,6 @@ figure{
         margin: 20px 0;
         text-align: center;
     }
+
+    
 }
