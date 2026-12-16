@@ -236,7 +236,15 @@ summary{
     display: block;
 }
 
-
+.pig-header{
+    width: 50%;
+    height: auto;
+    display: block;
+    /*padding-left: .5em;*/
+    padding-right: .5em;
+    padding-bottom: .5em;
+    align-items: center;
+}
 footer{
     text-align: center;
 }
@@ -421,6 +429,15 @@ figure{
         display: block;
         padding: 0;
         transform: rotate(357deg);
+    }
+    .pig-header{
+        width: 85%;
+        height: auto;
+        display: block;
+        /*padding-left: .5em;*/
+        padding-right: .5em;
+        padding-bottom: .5em;
+        align-items: center;
     }
     .left-image, video{
         width: 100%;
